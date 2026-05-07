@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 # Unity .gitignore Template
 # Source: https://github.com/github/gitignore/blob/main/Unity.gitignore
@@ -9,16 +10,24 @@
 # and distributed under Creative Commons Zero v1.0 Universal license.
 
 >>>>>>> 41b5fe9 (Car ai patrol to waypoints)
+=======
+>>>>>>> e82ac3d7276eb35984d903c2e362563a15a1f008
 # This .gitignore file should be placed at the root of your Unity project directory
 #
 # Get latest from https://github.com/github/gitignore/blob/main/Unity.gitignore
 #
+<<<<<<< HEAD
 <<<<<<< HEAD
 # Recommended: add any editor/OS/tool-specific ignore rules from the Global/ templates as needed.
 # See: https://github.com/github/gitignore/tree/main/Global
 #
 =======
 >>>>>>> 41b5fe9 (Car ai patrol to waypoints)
+=======
+# Recommended: add any editor/OS/tool-specific ignore rules from the Global/ templates as needed.
+# See: https://github.com/github/gitignore/tree/main/Global
+#
+>>>>>>> e82ac3d7276eb35984d903c2e362563a15a1f008
 .utmp/
 /[Ll]ibrary/
 /[Tt]emp/
@@ -30,10 +39,14 @@
 *.log
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 # By default unity supports Blender asset imports, *.blend1 blender files do not need to be commited to version control.
 =======
 # By default unity supports Blender asset imports, *.blend1 blender files do not need to be committed to version control.
 >>>>>>> 41b5fe9 (Car ai patrol to waypoints)
+=======
+# By default unity supports Blender asset imports, *.blend1 blender files do not need to be commited to version control.
+>>>>>>> e82ac3d7276eb35984d903c2e362563a15a1f008
 *.blend1
 *.blend1.meta
 
@@ -65,9 +78,13 @@ ExportedObj/
 *.unityproj
 *.sln
 <<<<<<< HEAD
+<<<<<<< HEAD
 *.slnx
 =======
 >>>>>>> 41b5fe9 (Car ai patrol to waypoints)
+=======
+*.slnx
+>>>>>>> e82ac3d7276eb35984d903c2e362563a15a1f008
 *.suo
 *.tmp
 *.user
@@ -123,8 +140,14 @@ InitTestScene*.unity*
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
 =======
 >>>>>>> 41b5fe9 (Car ai patrol to waypoints)
+=======
+
+# Auto-generated cache in Assets folder
+/[Aa]ssets/[Ss]ceneDependencyCache*
+>>>>>>> e82ac3d7276eb35984d903c2e362563a15a1f008
